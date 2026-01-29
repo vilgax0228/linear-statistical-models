@@ -1,0 +1,21 @@
+# Linear Regression with one predictor variable
+
+Regression analysis is a statistical methodology that utilizes the relation between two or more quantitative variables so that a response or outcome variable can be predicted from the other, or others.
+
+In this chapter, we consider the basic ideas of regression analysis and discuss the estimation of the parameters of regression models containing a single predictor variable.
+
+A predictor variable is used for predicting the response or outcome variable of interest.
+
+## 1.1 Relations between variables
+
+The concept of a relation between two variables, such as between family income and family expenditures for housing, is a familiar one. We distinguish between a *functional relation* and a *statistical relation*, and consider each of these in turn.
+
+A functional relation between two variables is expressed by a mathematical formula.
+
+If X denotes the independent variable and Y the dependent variable, a functional relation is of the form: Y=f(X). Given a particular value of X, the function f indicates the corresponding value of Y.
+
+A statistical relation, unlike a functional relation, is not a perfect one. In general, the observations for a statistical relation do not fall directly on the curve of relationship.
+
+In statistical terminology, each point in the scatter diagram represents a trial or a case.
+
+## 1.2 Regression models and their uses
